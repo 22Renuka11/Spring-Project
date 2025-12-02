@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+        <bean id="alian" class="SpringProject.Alien" autowire="byName">
+          <property name="age" value="21"/>
+          <constructor-arg name="salary" value="500000"/>
+          <property name="lap" ref="lap1"/>
+          <!-- <constructor-arg name="0" value="50"/>
+          <constructor-arg index="1" ref="lap1"/> -->
+        </bean>
+        <bean id="lap" class="SpringProject.Laptop">
+          <property name="marks" value="100"/>
+        </bean>
+        <bean id="lap1" class="SpringProject.Laptop"/>
+        <bean id="desktop" class="SpringProject.Desktop"/>
+
+</beans>
